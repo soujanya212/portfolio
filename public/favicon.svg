@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <rect x="0.5" y="0.5" width="39" height="39" rx="2" fill="#080808" stroke="#292929" />
+  <!-- Geometric S -->
+  <path
+    d="M19.5 12H11.5C10.1193 12 9 13.1193 9 14.5V17.5C9 18.8807 10.1193 20 11.5 20H17.5C18.8807 20 20 21.1193 20 22.5V25.5C20 26.8807 18.8807 28 17.5 28H9.5"
+    stroke="#F5F5F5"
+    stroke-width="2"
+    stroke-linecap="square"
+  />
+  <!-- Cantilevered T -->
+  <path
+    d="M21 12H31M26 12V28"
+    stroke="#B2AED8"
+    stroke-width="2"
+    stroke-linecap="square"
+  />
+</svg>
